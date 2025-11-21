@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --main-color: rgb(255, 235, 175);
+            --main-font: 'Times New Roman', Times, serif;
+        }
+        h1{
+            color: rgb(255, 235, 175);
+            font-family: 'Times New Roman', Times, serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            text-decoration: underline;
+            font-weight: lighter;
+            margin: 0%;
+        }
+        body {
+            background: linear-gradient(rgb(106, 109, 201), rgb(255, 235, 175));
+            height: 190vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0%;
+            position: relative;
+            flex-wrap: wrap;
+        }
+        @media (max-width: 440px){
+            p{
+                color: rgb(255, 235, 175);
+                font-family: 'Times New Roman', Times, serif;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 20px;
+                font-weight: lighter;
+                margin-top: 10px;
+            }
+        }
+        nav{
+            background-color: rgb(14, 89, 105);
+            text-align: center;
+            padding: 20px 0;
+            border-radius: 20px;
+            margin-bottom: 80px;
+        }
+        nav a{
+            color:rgb(255, 235, 175);;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        nav a:hover{
+            text-decoration: underline;
+        }
+        ul{
+            color: rgb(26, 106, 224);
+            font-size: 30px;
+            list-style-position: inside;
+            text-align: left;
+        }
+    img{
+    width: 250px;
+    }
+
+    .hearts{
+        color: rgb(255, 235, 175);
+        text-align: center;
+        font-size: 20px;
+    }
+    img{
+            width: 250px;
+            position: absolute;
+            right: 18%;
+            top: 40%;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"> HOME !</a>
+            <a href="About.html"> ABOUT ME !</a>
+            <a href="Contact.html"> CONTACTS !</a>
+            <a href="Preferences.html"> MORE !</a>
+        </nav>
+    </header>
+    <div class="hearts">
+        <h1>PREFERENCES<em>!</em></h1>
+        <p><h2>Additional details about me </h2></p>
+        <ul><h3>THINGS I LIKE</h3>
+            <li>Playing Games</li>
+            <li>Playing different kinds of Instruments/Music</li><img src="IMG20251106204603.jpg">
+            <li>Sleeping</li>
+            <li>Sports activities</li>
+            <img src="Untitled102_20251022160742.png" alt="">
+        </ul>
+        <ul><h3>THINGS I DISLIKE</h3>
+            <li>Forgeting easily</li>
+            <li>Lazyness</li>
+            <li>Annoying stuff or persons</li>
+            <li>Easily distracted</li>
+        </ul>
+        <ul><h3>FACTS</h3>
+            <li>I mostly spend my free time on Practicing my Music and Instruments.</li>
+            <li>I have a hard time remembering stuff or important things to do, because<br>
+             sometimes I think to my self that I have short term memory loss.</li>
+            <li>My favorite sport is Arnis, not only for sport but for self defense.</li>
+            <img src="Untitled102_20251022160836.png" alt="">
+        </ul>
+    </div>
+</body>
+</html>
